@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/nizi52/devops-ci-app"
+app_tag: "9acc332c7a1fd55347bc72a7406ce6d18b51f146"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
